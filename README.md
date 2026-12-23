@@ -8,7 +8,7 @@ A full-stack task management web application built with **HTML5, CSS3, Vanilla J
 
 - **Live Website URL:** *Pending deployment (`render.yaml` Blueprint included)*
 - **Backend API URL:** *Same origin (`<LIVE_URL>/api/tasks`)*
-- **GitHub Repository:** *Pending upload*
+- **GitHub Repository:** [https://github.com/varshitharajkumar29/todo-task-management-app](https://github.com/varshitharajkumar29/todo-task-management-app) *(push pending)*
 
 ---
 
@@ -85,7 +85,7 @@ See `backend/.env.example`:
 ### Steps
 1. Clone the repository and open the backend folder:
    ```bash
-   git clone YOUR_GITHUB_REPOSITORY_URL
+   git clone https://github.com/varshitharajkumar29/todo-task-management-app.git
    cd todo-task-management-app/backend
    ```
 2. Install dependencies:
@@ -140,4 +140,4 @@ See `backend/.env.example`:
 ## Author
 
 **Vasaguddam Varshitha**  
-B.Tech Computer Science and Engineering · Manipal University Jaipur
+B.Tech Computer Science and Engineering · Manipal University Jaipur · GitHub: [@varshitharajkumar29](https://github.com/varshitharajkumar29)
