@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: taskflow-app
+    runtime: node
+    rootDir: backend
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: DB_PATH
+        value: ./data/tasks.db
+      - key: CORS_ORIGIN
+        sync: false
