@@ -12,5 +12,3 @@ services:
         value: "22"
       - key: DB_PATH
         value: ./data/tasks.db
-      - key: CORS_ORIGIN
-        sync: false
