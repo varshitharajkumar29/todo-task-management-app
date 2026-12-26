@@ -6,8 +6,7 @@ A full-stack task management web application built with **HTML5, CSS3, Vanilla J
 
 ## Live Deployment
 
-- **Live Website URL:** *Pending deployment (`render.yaml` Blueprint included)*
-- **Backend API URL:** *Same origin (`<LIVE_URL>/api/tasks`)*
+- **Live Website URL:https://todo-app-y5rj.onrender.com
 - **GitHub Repository:** [https://github.com/varshitharajkumar29/todo-task-management-app](https://github.com/varshitharajkumar29/todo-task-management-app) *(push pending)*
 
 ---
